@@ -15,6 +15,7 @@ RUN case ${TARGETPLATFORM} in \
         glibc-langpack-en \
         hostname \
         git \
+        git-remote-gcrypt \
         perl \
         which \
         procps-ng \
