@@ -46,6 +46,7 @@ RUN case ${TARGETPLATFORM} in \
         jq \
         python3-devel \
         libxcrypt-compat \
+        pwgen \
     && dnf clean all \
     && rm -rf /var/cache/dnf
 # terraform {{
